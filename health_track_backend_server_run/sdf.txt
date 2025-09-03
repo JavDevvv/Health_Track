@@ -1,0 +1,11 @@
+cuando se crea una cuenta se crea por default como paciente pero al registrarse el usuario se solicita solo un correo y contraseña, se le asigna un id_usuario en la tabla de usuarios pero si un paciente quiere registrar a un usuario como un responsable el paciente en un apartado de registrar responsable le va solicitar el correo con el cual se registro el usuario con eso se va identificar el usuario para ver si hay un usuario registrado con ese correo y si si se tomara su Id_usuario y se registrara como responsable que podra ver su historial y sus datos que se registren de presion arterial y glucosa por el paciente pero tambien se le va solicitar (nombre, apellido paterno y materno, telefono en la tabla de responsable  y en la tabla de paciente 
+
+
+{
+  "message": "Inicio de sesión exitoso",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb3JyZW8iOiIxMjM0NUBnbWFpbC5jb20iLCJyb2xlIjoiMSIsImlhdCI6MTc0OTA4ODIwMywiZXhwIjoxNzQ5MDkxODAzfQ.yuaQcL3b-4SpcmcZrZTqZK7iOiTk_pcMcHO2qNF7c4Y",
+  "user": {
+    "correo": "12345@gmail.com",
+    "role": "1"
+  }
+}
